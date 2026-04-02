@@ -1,0 +1,107 @@
+/* 1. CENTER EVERYTHING ON SCREEN */
+body {
+    background: linear-gradient(135deg, #e0eafc, #cfdef3); /* Soft blue gradient */
+    font-family: 'Inter', sans-serif;
+    display: flex;
+    justify-content: center; /* Horizontal center */
+    align-items: center;     /* Vertical center */
+    height: 100vh;           /* Take up full screen height */
+    margin: 0;
+}
+
+/* 2. THE GLASS CARD */
+.app-card {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 40px;
+    border-radius: 24px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.05);
+    width: 380px;
+    text-align: center;
+}
+
+h1 {
+    font-weight: 600;
+    letter-spacing: -1px;
+    margin-bottom: 5px;
+    color: #1a1a1a;
+}
+
+#taskCount {
+    color: #888;
+    font-size: 0.9rem;
+    margin-bottom: 30px;
+}
+
+/* 3. INPUT STYLING */
+.input-group {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+input[type="text"] {
+    flex: 1;
+    padding: 12px 18px;
+    border: 1px solid #eee;
+    border-radius: 12px;
+    background: #f9f9f9;
+    outline: none;
+    transition: 0.3s;
+}
+
+input[type="text"]:focus {
+    background: white;
+    border-color: #000; /* Sophisticated black border on focus */
+}
+
+/* 4. BUTTONS */
+#addBtn {
+    background: #1a1a1a;
+    color: white;
+    border: none;
+    width: 45px;
+    border-radius: 12px;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+#clearBtn {
+    margin-top: 20px;
+    background: transparent;
+    color: #ff4d4d;
+    border: 1px solid #ff4d4d;
+    padding: 8px 15px;
+    border-radius: 8px;
+    font-size: 0.8rem;
+    cursor: pointer;
+}
+
+#clearBtn:hover {
+    background: #ff4d4d;
+    color: white;
+}
+
+/* 5. THE LIST ITEMS */
+li {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    padding: 12px 0;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.task-text {
+    flex: 1;
+    margin-left: 15px;
+    font-size: 1rem;
+    color: #444;
+}
+
+.del-btn {
+    background: #f0f0f0;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.7rem;
+}
